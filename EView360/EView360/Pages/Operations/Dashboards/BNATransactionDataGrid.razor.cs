@@ -115,6 +115,7 @@ namespace EView360.Pages.Operations.Dashboards
             EView360Models.Core.AppUser appUser = await localStorage.GetItemAsync<EView360Models.Core.AppUser>("AppUser");
             showGrid = false;
             showSpinner = true;
+            bNATransactionDashboard = new();
             await this.InvokeAsync(() => this.StateHasChanged());
             await common.TaskDelay();
             bNATransaction.UserId = appUser.UserId;

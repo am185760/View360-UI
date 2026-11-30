@@ -239,6 +239,28 @@
             SubReportdata.Rows.Add("d", "d", "d", -1);
 
         }
+
+        
+        if (data != null && data.Rows.Count > 0)
+        {
+            string columnName = "audit_log_id";
+            string tempColumnName = columnName + "_Temp";
+
+            DataColumn newColumn = new DataColumn(tempColumnName, typeof(long));
+            data.Columns.Add(newColumn);
+
+            foreach (DataRow row in data.Rows)
+            {
+                if (long.TryParse(row[columnName]?.ToString(), out long value))
+                    row[tempColumnName] = value;
+                else
+                    row[tempColumnName] = DBNull.Value;
+            }
+
+            data.Columns.Remove(columnName);
+
+            data.Columns[tempColumnName].ColumnName = columnName;
+        }
  
         logger.LogWarning($"AuditLogReportPage:GetAuditLogDetailReport] return from GetAuditLogDetailReport UI Service");
 

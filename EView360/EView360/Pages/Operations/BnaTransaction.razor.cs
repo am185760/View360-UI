@@ -143,6 +143,8 @@ namespace EView360.Pages.Operations
 
         private async Task LoadData()
         {
+            BnaTransactions = filteredBnaTransaction = new();
+
             showGrid = false;
             showSpinner = true;
             IsDisabled = true;
