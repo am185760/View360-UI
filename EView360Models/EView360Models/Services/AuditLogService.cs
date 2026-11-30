@@ -74,10 +74,10 @@ namespace EView360Models.Services
         public DataTable ConvertListToDataTable(List<AuditLogViewModel> auditLogs) 
         { 
             DataTable dt = new DataTable();
-            dt.Columns.Add("audit_log_id");
-            dt.Columns.Add("activity_time");
-            dt.Columns.Add("user_full_name");
-            dt.Columns.Add("message");
+            dt.Columns.Add("audit_log_id", typeof(long));
+            dt.Columns.Add("activity_time", typeof(string));
+            dt.Columns.Add("user_full_name", typeof(string));
+            dt.Columns.Add("message", typeof(string));
 
             for (int i = 0; i < auditLogs.Count; i++)
             {
