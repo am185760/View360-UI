@@ -1,0 +1,78 @@
+﻿Installing assembly 'C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.InstallLog
+   assemblypath = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe
+Rolling back assembly 'C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.InstallLog
+   assemblypath = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe
+Installing assembly 'C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.InstallLog
+   assemblypath = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe
+Rolling back assembly 'C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.InstallLog
+   assemblypath = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe
+Installing assembly 'C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.InstallLog
+   assemblypath = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe
+Installing service DatabaseArchiveService...
+Service DatabaseArchiveService has been successfully installed.
+Creating EventLog source DatabaseArchiveService in log Application...
+Rolling back assembly 'C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.InstallLog
+   assemblypath = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe
+Restoring event log to previous state for source DatabaseArchiveService.
+Service DatabaseArchiveService is being removed from the system...
+Service DatabaseArchiveService was successfully removed from the system.
+Installing assembly 'C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.InstallLog
+   assemblypath = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe
+Installing service DatabaseArchiveService...
+Service DatabaseArchiveService has been successfully installed.
+Creating EventLog source DatabaseArchiveService in log Application...
+Rolling back assembly 'C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.InstallLog
+   assemblypath = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe
+Restoring event log to previous state for source DatabaseArchiveService.
+Service DatabaseArchiveService is being removed from the system...
+Service DatabaseArchiveService was successfully removed from the system.
+Installing assembly 'C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.InstallLog
+   assemblypath = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe
+Installing service DatabaseArchiveService...
+Service DatabaseArchiveService has been successfully installed.
+Creating EventLog source DatabaseArchiveService in log Application...
+Committing assembly 'C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.InstallLog
+   assemblypath = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe
+Installing assembly 'C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.InstallLog
+   assemblypath = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe
+Installing service DatabaseArchiveService...
+Service DatabaseArchiveService has been successfully installed.
+Creating EventLog source DatabaseArchiveService in log Application...
+Committing assembly 'C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.InstallLog
+   assemblypath = C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe

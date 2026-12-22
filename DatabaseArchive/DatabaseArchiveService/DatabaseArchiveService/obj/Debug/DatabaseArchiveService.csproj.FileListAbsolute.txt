@@ -1,0 +1,11 @@
+C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe.config
+C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.exe
+C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\bin\Debug\DatabaseArchiveService.pdb
+C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\obj\Debug\DatabaseArchiveService.csproj.AssemblyReference.cache
+C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\obj\Debug\DatabaseArchiveService.csproj.SuggestedBindingRedirects.cache
+C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\obj\Debug\DatabaseArchiveService.ProjectInstaller.resources
+C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\obj\Debug\DatabaseArchiveService.Service1.resources
+C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\obj\Debug\DatabaseArchiveService.csproj.GenerateResource.cache
+C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\obj\Debug\DatabaseArchiveService.csproj.CoreCompileInputs.cache
+C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\obj\Debug\DatabaseArchiveService.exe
+C:\hamza\Tasks\Archieve Service\DatabaseArchiveService\DatabaseArchiveService\obj\Debug\DatabaseArchiveService.pdb
